@@ -479,6 +479,8 @@ Applications that integrate or involve the XRPL.
 - [XUMM.community](https://xumm.community/) 🪄✨ <kbd>M</kbd><kbd>T</kbd>
   <a name="app/xumm-community"></a> - Xumm Community is a useful wizard/tool that compliments the 
   XUMM wallet
+- [XORA](https://xora.finance): Custodial XRP and multi-asset web wallet and Telegram Mini App
+  supporting native XRP deposits, cross-chain swaps, and daily variable yield payouts.
 
 ## Mobile
 - [Spend The Bits](https://spendthebits.com/) 📱 App that let's you save and send Bitcoin _instantly_ by leveraging the XRPL
