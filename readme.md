@@ -90,6 +90,7 @@ Some basic things that are desirable, which also align with requirements [for be
 
 - [Gadget78's Spreadsheet](https://gadget78.co.uk) - A spreadsheet that started as a list of tokens. Now offers much more, including a rating and information not available directly through the XRPL; meticulously gathered and put together through Gadget78, and the twitter community of researchers that provide them information.
 - [XRPLF's self-assesstment](https://foundation.xrpl.org/token-assessment-framework/browse-token-self-assessments/) - A self-assesstment framework that consists of tokens' data, it is information that the issuer has written themselves.
+- [Dioptra](https://dioptraxrpl.com) _[Agent kit](https://github.com/dioptraxrpl/dioptra-agent-kit)_ - Check before your agent sends: signed XRPL token, issuer and payment risk information for agents, bots and wallets. From half a cent ($0.005), paid in RLUSD over x402; one free report per day. Information only, not advice.
 
 # XRPL DEX
 
