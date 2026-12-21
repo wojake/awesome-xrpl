@@ -479,6 +479,7 @@ Applications that integrate or involve the XRPL.
 - [XUMM.community](https://xumm.community/) 🪄✨ <kbd>M</kbd><kbd>T</kbd>
   <a name="app/xumm-community"></a> - Xumm Community is a useful wizard/tool that compliments the 
   XUMM wallet
+- [xrpl-intel-mcp](https://github.com/Hobie1Kenobi/xrpl-intel-mcp) - Free, open-source CLI and MCP server for AI agents: XRPL mainnet AMM pool preview, plus x402 pay-per-call AMM pool rankings, DEX depth and slippage, and issuer risk flags.
 
 ## Mobile
 - [Spend The Bits](https://spendthebits.com/) 📱 App that let's you save and send Bitcoin _instantly_ by leveraging the XRPL
