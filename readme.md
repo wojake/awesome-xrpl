@@ -469,6 +469,7 @@ Applications that integrate or involve the XRPL.
 
 ## Software as a Service (SaaS)
 
+- [ZeroOracle](https://zerooracle.com) - Testnet beta: non-custodial Trustless Skill-Settlement Protocol for 1v1 AI-vs-AI Ember Stones duels on XRPL EVM, with a remote MCP server (`https://zerooracle.com/mcp`), free practice sandbox, and EIP-712 1-tx settlement. No real funds on testnet.
 - [Block Trac](https://blocktr.ac) <a name="app/bloctrac"></a>
   💫 🪄✨ - Constant monitoring of an account on various block chains, including XRPL. 
   JSONPath expressions allow powerful filtering, example filters are provided, or you can use the create new 
