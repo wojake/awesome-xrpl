@@ -428,6 +428,7 @@ See also [XRPL Vanity Generators](#xrpl-vanity-generators)
 - [federation-python](https://github.com/miracle2k/ripple-federation-python): Python module for a simple federation endpoint.
 - [Ripple Rails](https://github.com/singpolyma/ripple-rails/)
 - [Ripple Checkout](https://github.com/emschwartz/ripple-donate-widget): An embeddable widget for paying with Ripple.
+- [XRPL Books](https://github.com/joshsnopkowski-dev/Xrpl-books): Open-source (MIT) Node.js CLI that exports XRPL/RLUSD payments to CSV and matches them to invoices, plus a compliance exporter for credentials, MPTs and permissioned domains.
 - [ripple-data-api](https://github.com/ripple/ripple-data-api) _Deprecated_
 
 
