@@ -138,6 +138,8 @@ XRPL Dev Tools pertaining to the [DEX](#xrpl-dex).
   This is its' documentation.
 - [API for Token Price Metrics from OnTheDEX.live](https://github.com/OnTheDEX/xrpledger-token-data-api) - Get accurate and up-to-date token trading data for all tokens traded on the XRP Ledger.  Includes live (via websocket) and static (via REST) API for price, volume and other metrics, plus OHLC data for charting use.
 
+- [NEUROBOY XRPL AMM Simulator & MCP](https://neuroboy.ai/tools/xrpl-amm-simulator) - Interactive XRPL XLS-30 AMM vs CLOB execution simulator plus a free, zero-auth read-only remote MCP server (`https://neuroboy.ai/mcp`) for querying live XRPL accounts, orderbooks, and AMM pools.
+
 _See also [XRPL Developer Tools](#xrpl-developer-tools)._
 
 # XRPL Validators
